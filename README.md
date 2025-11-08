@@ -14,7 +14,7 @@ docker run -d --name=netdata -p 19999:19999 netdata/netdata
 ## Access dashboard
 http://localhost:19999
 
-## output Images
+## OUTPUT Screenshot - IMAGES
 <img width="1164" height="85" alt="Screenshot 2025-11-08 233415" src="https://github.com/user-attachments/assets/e102e928-dca5-481f-ad27-494589a21aa8" />
 <hr>
 <img width="1350" height="592" alt="Screenshot 2025-11-08 232956" src="https://github.com/user-attachments/assets/899673d8-db71-4e54-891f-5762f52c5c35" />
