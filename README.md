@@ -25,5 +25,5 @@ http://localhost:19999
 <hr>
 ```
 
-The EN=nd of Task by <b>LOKESH K</b>
+The End of Task - 7 by <b>LOKESH K</b>
 
